@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Abhinav642007/DSA/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1572-matrix-diagonal-sum](https://github.com/Abhinav642007/DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1816-truncate-sentence](https://github.com/Abhinav642007/DSA/tree/master/1816-truncate-sentence) |
+| [1929-concatenation-of-array](https://github.com/Abhinav642007/DSA/tree/master/1929-concatenation-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Abhinav642007/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Abhinav642007/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Abhinav642007/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -498,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/Abhinav642007/DSA/tree/master/0566-reshape-the-matrix) |
 | [0735-asteroid-collision](https://github.com/Abhinav642007/DSA/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/Abhinav642007/DSA/tree/master/0867-transpose-matrix) |
+| [1929-concatenation-of-array](https://github.com/Abhinav642007/DSA/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Abhinav642007/DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
