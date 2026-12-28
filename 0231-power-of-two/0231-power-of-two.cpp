@@ -1,12 +1,18 @@
 class Solution {
 public:
     bool isPowerOfTwo(int n) {
-        for(int i=0;i<=30;i++){
-            int ans= pow(2,i);
-            if (ans==n){
-                return true;
+        
+        int cntOfOnes = 0;
+
+        while(n > 0) {
+
+            if(n & 1) {
+                cntOfOnes++;
             }
+
+            n >>= 1;
         }
-        return false;
+
+        return (cntOfOnes == 1);
     }
 };
