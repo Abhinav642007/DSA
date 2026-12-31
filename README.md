@@ -733,5 +733,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0596-classes-with-at-least-5-students](https://github.com/Abhinav642007/DSA/tree/master/0596-classes-with-at-least-5-students) |
 | [0620-not-boring-movies](https://github.com/Abhinav642007/DSA/tree/master/0620-not-boring-movies) |
 | [1683-invalid-tweets](https://github.com/Abhinav642007/DSA/tree/master/1683-invalid-tweets) |
+| [1693-daily-leads-and-partners](https://github.com/Abhinav642007/DSA/tree/master/1693-daily-leads-and-partners) |
 | [1873-calculate-special-bonus](https://github.com/Abhinav642007/DSA/tree/master/1873-calculate-special-bonus) |
 <!---LeetCode Topics End-->
